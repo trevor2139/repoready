@@ -1,0 +1,8 @@
+RepoReady | sample | 6 gaps
+FOUND  README            README.md
+CHECK  Getting started   Add installation steps and a runnable example to the README.
+CHECK  License           Add the full chosen license so others know the reuse terms.
+CHECK  Tests             Cover a successful run and an invalid input with automated tests.
+CHECK  CI                Run the test command on clean checkouts for each proposed change.
+CHECK  Version           Record a release identifier in VERSION or package metadata.
+CHECK  Release notes     Add a CHANGELOG.md entry describing changes and migration steps.
